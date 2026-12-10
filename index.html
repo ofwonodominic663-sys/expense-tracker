@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense-tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app">
+        <h1>Expense-tracker</h1>
+        <h2>Total spent <span id="total">0</span></h2>
+
+
+        <form id="expense-form">
+            <input type="text" id="name" placeholder="What did you buy" required>
+            <input type="number" id="amount" placeholder="Amount" min="1"required>
+            <button type="submit">Add</button>
+        </form>
+
+        <ul id="expense-list"></ul>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
